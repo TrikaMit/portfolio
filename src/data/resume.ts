@@ -97,11 +97,10 @@ export const resume: Resume = {
       summary: '',
       highlights: [
         'Co-led front-end development of a regulatory platform that tens of thousands of migrated clients used to re-submit account documents, shipping on schedule within a 4-month window.',
-        'Built a greenfield React/TypeScript mobile web app and cut its initial bundle 95%; after an executive comparison with native builds, leadership chose web for the next product.',
+        'Built a greenfield React/TypeScript mobile web app and cut its initial bundle 95%.',
         "Led front end for the platform's first digital onboarding journey within weeks of joining, shipping flows for three client segments on an architecture I proposed.",
         'Designed a configuration-driven pattern for six planned transfer flows and built its working MVP with GitHub Copilot generating most of the code.',
-        'Introduced Playwright end-to-end testing to a front-end codebase with no automated coverage, starting with the core stock-buy flow.',
-        'Informally led 3 engineers new to the team, including a new grad, through onboarding, code review and coding standards.',
+        'POC on Playwright end-to-end testing. Presented at RBC-wide Catalyst conference.',
       ],
       stack: ['TypeScript', 'React', 'React Query', 'Vite', 'Playwright'],
     },
@@ -164,12 +163,6 @@ export const resume: Resume = {
         imageAlt: 'The Workout app’s player screen, paused on a set of bench press.',
       },
     },
-    {
-      id: 'trikadance-com',
-      name: 'trikadance.com',
-      summary: 'This site, designed and built end to end and deployed to GitHub Pages.',
-      stack: ['React', 'TypeScript', 'Tailwind CSS', 'Vite'],
-    },
   ],
   skills: [
     {
@@ -210,7 +203,7 @@ export const resume: Resume = {
     },
     {
       group: 'Also',
-      items: [{ name: 'Stripe API' }, { name: 'WCAG accessibility' }, { name: 'English/French i18n' }],
+      items: [{ name: 'Stripe API' }, { name: 'WCAG accessibility' }],
     },
   ],
   awards: [
