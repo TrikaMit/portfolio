@@ -443,6 +443,24 @@
   margin: 2.75rem 0 0 calc(1.75rem - 5px);
 }
 
+/* The desk sits under the links on a phone, and beside the name from 1024px.
+   The start dot stays on the row below both, so the river begins under the links. */
+.desk {
+  height: clamp(16rem, 58vw, 22rem);
+  margin-top: 1.15rem;
+  pointer-events: none;
+}
+.desk canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+}
+.desk[data-ready] canvas {
+  opacity: 1;
+  transition: opacity 0.55s var(--ease-out);
+}
+
 @media (min-width: 768px) {
   .heroNav {
     display: flex;
@@ -455,6 +473,33 @@
   }
   .start {
     margin-left: 4rem;
+  }
+}
+
+/* The first river segment runs sideways at the start dot's height. Keep the
+   picture above that line, or the path cuts through the rug. */
+@media (min-width: 1024px) {
+  .hero {
+    padding-top: calc(clamp(2.5rem, 7vh, 4rem) + 2.2rem);
+  }
+  .heroText {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(17rem, 26rem);
+    column-gap: 2rem;
+    align-items: center;
+    max-width: none;
+  }
+  .desk {
+    position: static;
+    grid-column: 2;
+    grid-row: 1;
+    width: 100%;
+    height: min(22rem, 48vh);
+    margin: 0;
+  }
+  .start {
+    grid-column: 1 / -1;
+    grid-row: 2;
   }
 }
 
@@ -884,7 +929,8 @@
   .link,
   .pdf,
   .pdf svg,
-  .jumpLink {
+  .jumpLink,
+  .desk[data-ready] canvas {
     transition: none;
   }
   .river :global(.river-walker),
@@ -906,6 +952,7 @@
   .skip,
   .heroNav,
   .heroMenu,
+  .desk,
   .bar,
   .footer,
   .stoneCell,

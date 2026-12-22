@@ -6,6 +6,7 @@ import Stone from '@/components/resume/Stone'
 import { seedFrom } from '@/lib/seed'
 import RiverPath from '@/components/resume/RiverPath'
 import ContactLinks from '@/components/ContactLinks'
+import DeskScene from '@/components/DeskScene'
 import SelfDrawingSignature from '@/components/SelfDrawingSignature'
 import StillSignature from '@/components/StillSignature'
 import { ArrowIcon, MobileMenu, PageLinks, PdfAction } from '@/components/SiteNav'
@@ -265,20 +266,23 @@ export default function Resume() {
             {menu}
           </div>
           <div className={styles.heroText}>
-            <h1 className={styles.name} data-text>
-              <span className={styles.srOnly}>{resume.name}</span>
-              {signature}
-            </h1>
-            <p className={styles.role} data-text>
-              {resume.role}
-              {resume.location && <span> · {resume.location}</span>}
-            </p>
-            <ul className={styles.heroLinks} data-text>
-              <li>
-                <PdfAction />
-              </li>
-              <ContactLinks />
-            </ul>
+            <div>
+              <h1 className={styles.name} data-text>
+                <span className={styles.srOnly}>{resume.name}</span>
+                {signature}
+              </h1>
+              <p className={styles.role} data-text>
+                {resume.role}
+                {resume.location && <span> · {resume.location}</span>}
+              </p>
+              <ul className={styles.heroLinks} data-text>
+                <li>
+                  <PdfAction />
+                </li>
+                <ContactLinks />
+              </ul>
+            </div>
+            <DeskScene className={styles.desk} />
             <span ref={startRef} className={styles.start} aria-hidden="true" />
           </div>
         </header>
