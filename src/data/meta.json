@@ -5,11 +5,11 @@
     "home": {
       "path": "/",
       "file": "index.html",
-      "title": "Trika Dance · Full-stack software engineer",
-      "description": "Resume of Trika Dance, full-stack software engineer: experience, projects, skills and education.",
-      "ogDescription": "Full-stack engineer with 7 years in React, TypeScript, Node.js and PostgreSQL.",
+      "title": "Trika Dance · Lead Full Stack Developer",
+      "description": "Resume of Trika Dance, lead full stack developer: experience, projects, skills, awards and education.",
+      "ogDescription": "Full-stack engineer with 7 years in React, TypeScript, Node.js and PostgreSQL, leading front-end work at RBC Direct Investing.",
       "image": "/og/home.png",
-      "imageAlt": "Trika Dance, full-stack software engineer. trikadance.com"
+      "imageAlt": "Trika Dance, lead full stack developer. trikadance.com"
     },
     "projects": {
       "path": "/projects",

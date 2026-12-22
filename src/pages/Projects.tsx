@@ -216,7 +216,7 @@ export default function Projects() {
             <nav aria-label="Site">
               <PageLinks page="projects" />
             </nav>
-            <PdfAction className={rs.barPdf} printable={false} />
+            <PdfAction className={rs.barPdf} />
           </div>
           <MobileMenu
             sections={chapters.map((c) => ({ id: c.id, label: c.title }))}

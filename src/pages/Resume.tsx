@@ -14,13 +14,14 @@ import styles from './Resume.module.css'
 import { useMetaDescription } from '@/lib/useMetaDescription'
 import meta from '@/data/meta.json'
 
-type Group = 'about' | 'experience' | 'projects' | 'skills' | 'education' | 'contact'
+type Group = 'about' | 'experience' | 'projects' | 'skills' | 'awards' | 'education' | 'contact'
 
 const GROUP_LABELS: Record<Group, string> = {
   about: 'About',
   experience: 'Experience',
   projects: 'Projects',
   skills: 'Skills',
+  awards: 'Awards',
   education: 'Education',
   contact: 'Contact',
 }
@@ -114,7 +115,7 @@ function RoleBody({ role, heading }: { role: Role; heading?: string }) {
           ))}
         </ol>
       )}
-      <p className={styles.body}>{role.summary}</p>
+      {role.summary && <p className={styles.body}>{role.summary}</p>}
       {role.highlights.length > 0 && (
         <ul className={styles.highlights}>
           {role.highlights.map((h, i) => (
@@ -161,6 +162,7 @@ export default function Resume() {
     ...(resume.experience.length ? (['experience'] as const) : []),
     ...(resume.projects.length ? (['projects'] as const) : []),
     ...(resume.skills.length ? (['skills'] as const) : []),
+    ...(resume.awards.length ? (['awards'] as const) : []),
     ...(resume.education.length ? (['education'] as const) : []),
     'contact',
   ]
@@ -267,7 +269,10 @@ export default function Resume() {
               <span className={styles.srOnly}>{resume.name}</span>
               {signature}
             </h1>
-            <p className={styles.role} data-text>{resume.role}</p>
+            <p className={styles.role} data-text>
+              {resume.role}
+              {resume.location && <span> · {resume.location}</span>}
+            </p>
             <ul className={styles.heroLinks} data-text>
               <li>
                 <PdfAction />
@@ -376,6 +381,21 @@ export default function Resume() {
                     </div>
                   ))}
                 </dl>
+              </Stop>
+            </div>
+          )}
+
+          {resume.awards.length > 0 && (
+            <div id="awards" className={styles.group}>
+              <Stop id="awards-all" index={index++} lead active={active === 'awards-all'} register={register} labelledBy="awards-heading">
+                <h2 id="awards-heading" className={styles.groupHeading}>
+                  Awards
+                </h2>
+                <ul className={styles.highlights}>
+                  {resume.awards.map((award) => (
+                    <li key={award.id}>{award.name}</li>
+                  ))}
+                </ul>
               </Stop>
             </div>
           )}

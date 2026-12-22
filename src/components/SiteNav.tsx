@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { resume } from '@/data/resume'
 import { cn } from '@/lib/cn'
 import styles from '@/pages/Resume.module.css'
 
@@ -32,22 +31,21 @@ export function DownloadIcon() {
   )
 }
 
-// Until the real PDF is added, "Save as PDF" prints the page it is on, so it
-// only appears where that page is the resume.
-export function PdfAction({ className, printable = true }: { className?: string; printable?: boolean }) {
-  if (resume.pdfUrl) {
-    return (
-      <a className={cn(styles.pdf, className)} href={resume.pdfUrl} download>
-        <DownloadIcon />
-        Download PDF
-      </a>
-    )
+// Builds a résumé file from the page content. It is the same file on every
+// page, so the case study offers it too.
+export function PdfAction({ className }: { className?: string }) {
+  const [pending, setPending] = useState(false)
+  const onClick = () => {
+    if (pending) return
+    setPending(true)
+    void import('@/lib/downloadResumePdf')
+      .then((mod) => mod.downloadResumePdf())
+      .finally(() => setPending(false))
   }
-  if (!printable) return null
   return (
-    <button type="button" className={cn(styles.pdf, className)} onClick={() => window.print()}>
+    <button type="button" className={cn(styles.pdf, className)} onClick={onClick} disabled={pending} aria-busy={pending || undefined}>
       <DownloadIcon />
-      Save as PDF
+      Download PDF
     </button>
   )
 }
@@ -169,7 +167,7 @@ export function MobileMenu({
           <nav aria-label="Site">
             <PageLinks page={page} />
           </nav>
-          <PdfAction printable={page === 'resume'} />
+          <PdfAction />
         </div>
       </div>
     </div>

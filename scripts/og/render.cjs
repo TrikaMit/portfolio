@@ -5,7 +5,7 @@ const path = require('node:path')
 const root = path.resolve(__dirname, '../..')
 const tpl = 'file://' + path.join(__dirname, 'template.html')
 const pages = [
-  { out: 'public/og/home.png', title: 'Trika Dance', sub: 'Full-stack software engineer. 7 years in React, TypeScript, Node.js and PostgreSQL.' },
+  { out: 'public/og/home.png', title: 'Trika Dance', sub: 'Lead Full Stack Developer. 7 years in React, TypeScript, Node.js and PostgreSQL.' },
   {
     out: 'public/og/workout.png',
     eyebrow: 'Case study',

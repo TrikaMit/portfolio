@@ -101,6 +101,10 @@
 .pdf:hover svg {
   transform: translateY(2px);
 }
+.pdf:disabled {
+  cursor: progress;
+  opacity: 0.6;
+}
 
 /* ---------- compact bar ---------- */
 
