@@ -1,0 +1,506 @@
+/* The Workout case study: screen and story. Each chapter is one phone beside a
+   short paragraph, alternating sides, joined by the same river path as the
+   resume. The app's own colours stay inside its screens. */
+
+/* ---------- hero ---------- */
+
+.hero {
+  position: relative;
+  z-index: 1;
+}
+/* Same bar as the resume's compact bar, but always there: it sticks to the
+   top from the first frame instead of appearing after the hero. */
+.siteBar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: linear-gradient(var(--color-ground) calc(100% - 1.1rem), rgb(244 246 243 / 0));
+}
+.topInner {
+  justify-content: space-between;
+  flex-wrap: nowrap;
+}
+.home {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  letter-spacing: -0.01em;
+  color: var(--color-ink);
+  text-decoration: none;
+}
+.heroText {
+  /* The bar above is always on screen, so the title sits just under it.
+     The bar's own bottom padding is the breath; a hero drop left a blank band. */
+  padding-top: 0.25rem;
+  max-width: 46rem;
+}
+.title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: clamp(3.5rem, 10vw, 6rem);
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+}
+.headline {
+  margin: 1.1rem 0 0;
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: clamp(1.35rem, 2.4vw, 1.75rem);
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+.facts {
+  margin: 1.4rem 0 0;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: var(--color-ink-soft);
+  max-width: 40rem;
+}
+.factsStrong {
+  color: var(--color-ink);
+  font-weight: 500;
+}
+
+.contents {
+  margin-top: 2rem;
+}
+.contents ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.4rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 0.9375rem;
+}
+.contents a {
+  color: var(--color-ink-soft);
+  text-decoration: none;
+  padding-bottom: 0.15rem;
+  border-bottom: 1px solid var(--color-line);
+  transition: color 0.3s var(--ease-out), border-color 0.3s var(--ease-out);
+}
+.contents a:hover,
+.contents a[aria-current] {
+  color: var(--color-ink);
+  border-bottom-color: var(--color-ink);
+}
+
+.start {
+  display: block;
+  width: 10px;
+  height: 10px;
+  margin: 2.5rem 0 0 calc(1.75rem - 5px);
+}
+
+@media (min-width: 768px) {
+  .heroText {
+    margin-left: 8.333%;
+  }
+  .start {
+    margin-left: 0.25rem;
+  }
+}
+
+/* ---------- chapters ---------- */
+
+.chapters {
+  position: relative;
+  z-index: 1;
+  padding-bottom: clamp(3rem, 10vh, 6rem);
+}
+
+.chapter {
+  display: grid;
+  grid-template-columns: 3.5rem minmax(0, 1fr);
+  column-gap: 0.9rem;
+  row-gap: 1.75rem;
+  padding-block: clamp(3rem, 8vh, 5rem);
+  /* Lands the chapter's first content 6rem from the top, just under the
+     sticky bar (about 5.3rem with its fade), whatever the padding resolves to. */
+  scroll-margin-top: max(0px, calc(6rem - clamp(3rem, 8vh, 5rem)));
+}
+.media {
+  grid-column: 2;
+  grid-row: 1;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+}
+.media .phones {
+  width: 100%;
+}
+.phones:not(.pair) {
+  max-width: 20rem;
+}
+.pair {
+  max-width: 35rem;
+}
+.stoneCell {
+  grid-column: 1;
+  grid-row: 1;
+  justify-self: center;
+  align-self: start;
+  margin-top: 0.4rem;
+}
+.text {
+  grid-column: 2;
+  min-width: 0;
+  max-width: 36rem;
+}
+.solo .text {
+  grid-row: 1;
+  max-width: 40rem;
+}
+.wide {
+  grid-column: 1 / -1;
+  margin: 0;
+  min-width: 0;
+}
+
+.stoneCell svg {
+  display: block;
+  width: 3.5rem;
+  height: auto;
+  filter: saturate(0.4) brightness(1.1) contrast(0.78) blur(0.5px)
+    drop-shadow(0 5px 7px rgb(70 88 74 / 0.12));
+  transform: scale(0.92);
+  transition:
+    filter 0.9s var(--ease-out),
+    transform 0.9s var(--ease-out);
+}
+.chapter[data-active] .stoneCell svg {
+  filter: saturate(1) brightness(1) contrast(1) blur(0) drop-shadow(0 10px 14px rgb(60 78 64 / 0.24));
+  transform: none;
+}
+
+/* ---------- phones ---------- */
+
+.phones {
+  display: flex;
+  gap: clamp(0.75rem, 2vw, 1.5rem);
+  align-items: flex-start;
+}
+.phone {
+  width: min(20rem, 100%);
+  padding: 0.5rem;
+  border-radius: 2.6rem;
+  background: #1b1d1c;
+  box-shadow:
+    0 1px 0 rgb(255 255 255 / 0.06) inset,
+    0 24px 44px -14px rgb(45 62 50 / 0.38),
+    0 6px 12px -4px rgb(45 62 50 / 0.18);
+}
+.screen {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1206 / 2622;
+  border-radius: 2.1rem;
+  background: #111413;
+  object-fit: cover;
+}
+.pair .phone {
+  width: calc(50% - 0.5rem);
+  max-width: 17rem;
+  padding: 0.4rem;
+  border-radius: 2.1rem;
+}
+.pair .screen {
+  border-radius: 1.7rem;
+}
+/* the second screen steps down, like the next stone */
+.pair .phone + .phone {
+  margin-top: clamp(2rem, 8vw, 4.5rem);
+}
+.caption {
+  margin-top: 1rem;
+  max-width: 22rem;
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: var(--color-ink-soft);
+  text-wrap: pretty;
+}
+
+/* ---------- type ---------- */
+
+.heading {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.body {
+  margin: 1rem 0 0;
+  text-wrap: pretty;
+}
+.heading + .body {
+  margin-top: 1.1rem;
+}
+
+.lists {
+  display: grid;
+  gap: 1.5rem 2.5rem;
+  margin-top: 1.5rem;
+}
+@media (min-width: 560px) {
+  .lists {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.listHeading {
+  margin: 0 0 0.5rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--color-ink-soft);
+  text-align: left;
+}
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.list li {
+  position: relative;
+  padding-left: 1.25rem;
+  margin-top: 0.4rem;
+  text-wrap: pretty;
+}
+.list li::before {
+  content: '';
+  position: absolute;
+  left: 0.1rem;
+  top: 0.72em;
+  width: 0.5rem;
+  height: 0.32rem;
+  border-radius: 50%;
+  background: var(--color-moss);
+}
+
+.code {
+  margin: 1.75rem 0 0;
+}
+.codeLabel {
+  font-size: 0.8125rem;
+  color: var(--color-ink-soft);
+  margin-bottom: 0.45rem;
+}
+.code pre {
+  margin: 0;
+  padding: 1rem 1.15rem;
+  overflow-x: auto;
+  border-radius: 0.75rem;
+  background: #eaefe9;
+  font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  font-size: 0.78rem;
+  line-height: 1.65;
+  color: var(--color-ink);
+  tab-size: 2;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-line) transparent;
+}
+
+.next {
+  margin: 1.75rem 0 0;
+  font-size: 0.9375rem;
+}
+.nextLink {
+  font-weight: 500;
+  color: var(--color-moss-deep);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.35em;
+  transition: color 0.3s var(--ease-out);
+}
+.nextLink:hover {
+  color: #2d5139;
+}
+/* The case study's last word: back to the resume, or straight to contact. */
+.closingLine {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+.closingContacts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem 1.4rem;
+  color: var(--color-ink-soft);
+}
+.closingContacts ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* ---------- how it's built ---------- */
+
+.diagram {
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-line) transparent;
+}
+.wide img {
+  display: block;
+  width: 100%;
+  min-width: 42rem;
+  height: auto;
+  max-width: 66rem;
+}
+.scrollHint {
+  margin: 0.5rem 0 0;
+  font-size: 0.8125rem;
+  color: var(--color-ink-soft);
+}
+@media (min-width: 900px) {
+  .scrollHint {
+    display: none;
+  }
+}
+.decisions {
+  width: 100%;
+  max-width: 66rem;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+}
+.decisions caption {
+  margin-bottom: 0.25rem;
+}
+.decisions th,
+.decisions td {
+  display: block;
+  text-align: left;
+  vertical-align: top;
+  padding: 0;
+}
+.decisions tr {
+  display: block;
+  padding: 0.85rem 0;
+  border-top: 1px solid var(--color-line);
+}
+.decisions tbody th {
+  font-weight: 600;
+}
+.decisions td {
+  color: var(--color-ink-soft);
+  margin-top: 0.15rem;
+}
+
+/* ---------- wide screens: screen and story side by side ---------- */
+
+@media (min-width: 900px) {
+  .chapter {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: clamp(1rem, 2vw, 2rem);
+    row-gap: 3rem;
+    align-items: center;
+    padding-block: clamp(4rem, 12vh, 7rem);
+  }
+  .stoneCell {
+    grid-row: 1;
+    align-self: center;
+    margin-top: 0;
+  }
+  .stoneCell svg {
+    width: min(var(--w), 10vw);
+    filter: saturate(0.4) brightness(1.1) contrast(0.78) blur(1px)
+      drop-shadow(0 10px 14px rgb(70 88 74 / 0.14));
+  }
+  .media,
+  .text {
+    grid-row: 1;
+  }
+
+  .mediaLeft .media {
+    grid-column: 1 / span 5;
+    align-items: flex-end;
+  }
+  .mediaLeft .phones {
+    justify-content: flex-end;
+  }
+  .mediaLeft .caption {
+    text-align: right;
+  }
+  .mediaLeft .stoneCell {
+    grid-column: 6 / span 1;
+  }
+  .mediaLeft .text {
+    grid-column: 7 / span 6;
+  }
+
+  .mediaRight .text {
+    grid-column: 1 / span 6;
+    justify-self: end;
+  }
+  .mediaRight .stoneCell {
+    grid-column: 7 / span 1;
+  }
+  .mediaRight .media {
+    grid-column: 8 / span 5;
+  }
+
+  .solo .stoneCell {
+    grid-column: 2 / span 1;
+    align-self: start;
+    margin-top: 0.2rem;
+  }
+  .solo .text {
+    grid-column: 3 / span 8;
+  }
+  .wide {
+    grid-column: 2 / span 10;
+  }
+
+  .decisions tr {
+    display: table-row;
+    padding: 0;
+  }
+  .decisions th,
+  .decisions td {
+    display: table-cell;
+    padding: 0.9rem 0;
+    border-top: 1px solid var(--color-line);
+  }
+  .decisions tbody th {
+    width: 38%;
+    padding-right: 2rem;
+  }
+  .decisions td {
+    margin-top: 0;
+  }
+}
+
+/* ---------- motion and print ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .stoneCell svg,
+  .contents a,
+  .nextLink {
+    transition: none;
+  }
+}
+
+@media print {
+  .stoneCell,
+  .contents,
+  .next {
+    display: none;
+  }
+  .chapter {
+    break-inside: avoid;
+    padding-block: 1.5rem;
+  }
+  .phone {
+    box-shadow: none;
+  }
+}

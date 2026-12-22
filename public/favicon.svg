@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>TD</title>
+  <!-- Hand-drawn monoline script "TD" on a moss stone; no font needed. -->
+  <path fill="#3f6b4f" d="M32 3c16 0 29 10 29 28 0 18-13 30-30 30C14 61 3 50 3 33 3 15 16 3 32 3z"/>
+  <g fill="none" stroke="#f4f6f3" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 25c-3-3-1-8 4-9 6-1 11 1 16 0 4-1 7-2 9-4"/>
+    <path d="M28 16c0 10-2 19-6 26-2 4-7 6-9 3-1-2 1-4 3-3"/>
+    <path d="M39 21c-1 8-3 16-6 24"/>
+    <path d="M27 45c3 2 8 2 12 1 8-2 13-9 12-17-1-7-7-11-14-10-5 1-8 4-8 7 0 2 2 3 4 2"/>
+  </g>
+</svg>

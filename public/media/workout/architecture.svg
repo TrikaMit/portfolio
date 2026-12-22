@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="515" viewBox="20 95 1060 515">
+  <rect width="1060" height="515" fill="none"/>
+  <rect x="40" y="110" width="700" height="480" rx="18" fill="#fbfcfa" stroke="#c9d2ca"/>
+  <text x="64" y="146" fill="#3f6b4f" font-family="Figtree, sans-serif" font-size="14" font-weight="700">PHONE</text>
+  <rect x="64" y="170" width="300" height="72" rx="12" fill="#eef2ee" stroke="#b9c3ba"/>
+  <text x="84" y="200" fill="#263028" font-family="Figtree, sans-serif" font-size="16" font-weight="600">Expo Router screens</text>
+  <text x="84" y="222" fill="#56645a" font-family="Figtree, sans-serif" font-size="13">Train, Food, Body, player, Generate</text>
+  <rect x="400" y="170" width="300" height="72" rx="12" fill="#eef2ee" stroke="#b9c3ba"/>
+  <text x="420" y="200" fill="#263028" font-family="Figtree, sans-serif" font-size="16" font-weight="600">Week resolver</text>
+  <text x="420" y="222" fill="#56645a" font-family="Figtree, sans-serif" font-size="13">Pure. Week N is computed.</text>
+  <rect x="64" y="280" width="300" height="72" rx="12" fill="#eef2ee" stroke="#b9c3ba"/>
+  <text x="84" y="310" fill="#263028" font-family="Figtree, sans-serif" font-size="16" font-weight="600">Player state machine</text>
+  <text x="84" y="332" fill="#56645a" font-family="Figtree, sans-serif" font-size="13">Clock from timestamps</text>
+  <rect x="400" y="280" width="300" height="72" rx="12" fill="#eef2ee" stroke="#b9c3ba"/>
+  <text x="420" y="310" fill="#263028" font-family="Figtree, sans-serif" font-size="16" font-weight="600">SQLite</text>
+  <text x="420" y="332" fill="#56645a" font-family="Figtree, sans-serif" font-size="13">Templates, sessions, food, weight</text>
+  <rect x="64" y="390" width="300" height="72" rx="12" fill="#eef2ee" stroke="#b9c3ba"/>
+  <text x="84" y="420" fill="#263028" font-family="Figtree, sans-serif" font-size="16" font-weight="600">Bundled libraries</text>
+  <text x="84" y="442" fill="#56645a" font-family="Figtree, sans-serif" font-size="13">Exercises and foods, offline</text>
+  <rect x="400" y="390" width="300" height="72" rx="12" fill="#eef2ee" stroke="#b9c3ba"/>
+  <text x="420" y="420" fill="#263028" font-family="Figtree, sans-serif" font-size="16" font-weight="600">Audio coach and watch bridge</text>
+  <text x="420" y="442" fill="#56645a" font-family="Figtree, sans-serif" font-size="13">Speech, beeps, WatchConnectivity</text>
+  <rect x="64" y="500" width="636" height="64" rx="12" fill="#e6eef1" stroke="#9fb9c4"/>
+  <text x="84" y="528" fill="#3d6878" font-family="Figtree, sans-serif" font-size="15">Local-first: no accounts, no sync, no shared server.</text>
+  <text x="84" y="550" fill="#3d6878" font-family="Figtree, sans-serif" font-size="13">Each phone is its own database. “Use your own AI” is copy and paste, with no network call.</text>
+
+  <rect x="780" y="110" width="280" height="316" rx="18" fill="#fbfcfa" stroke="#c9d2ca"/>
+  <text x="804" y="146" fill="#3d6878" font-family="Figtree, sans-serif" font-size="14" font-weight="700">OPTIONAL · HOME WI-FI ONLY</text>
+  <rect x="804" y="166" width="232" height="80" rx="12" fill="#eef2ee" stroke="#b9c3ba"/>
+  <text x="820" y="194" fill="#263028" font-family="Figtree, sans-serif" font-size="16">Generation dev server</text>
+  <text x="820" y="214" fill="#56645a" font-family="Figtree, sans-serif" font-size="13">Node, on my Mac</text>
+  <text x="820" y="232" fill="#56645a" font-family="Figtree, sans-serif" font-size="13">Holds the model API key</text>
+  <rect x="804" y="270" width="232" height="62" rx="12" fill="#eef2ee" stroke="#b9c3ba"/>
+  <text x="820" y="297" fill="#263028" font-family="Figtree, sans-serif" font-size="16">Model API</text>
+  <text x="820" y="318" fill="#56645a" font-family="Figtree, sans-serif" font-size="13">Anthropic by default</text>
+  <path d="M920 246 V270" stroke="#b9c3ba" stroke-width="2"/>
+  <text x="804" y="360" fill="#56645a" font-family="Figtree, sans-serif" font-size="13">Phone sends only the typed request.</text>
+  <text x="804" y="380" fill="#56645a" font-family="Figtree, sans-serif" font-size="13">Schema and library checks, one retry.</text>
+  <text x="804" y="400" fill="#56645a" font-family="Figtree, sans-serif" font-size="13">Shown for review, saved on Save.</text>
+  <path d="M700 206 H804" stroke="#b9c3ba" stroke-width="2"/>
+
+  <rect x="780" y="446" width="280" height="144" rx="18" fill="none" stroke="#9aa59c" stroke-dasharray="6 5"/>
+  <text x="804" y="482" fill="#56645a" font-family="Figtree, sans-serif" font-size="14" font-weight="700">FUTURE · NOT BUILT</text>
+  <text x="804" y="510" fill="#263028" font-family="Figtree, sans-serif" font-size="15">Hosted generation,</text>
+  <text x="804" y="530" fill="#263028" font-family="Figtree, sans-serif" font-size="15">for example AWS Lambda</text>
+  <text x="804" y="558" fill="#56645a" font-family="Figtree, sans-serif" font-size="13">So Generate works away from home.</text>
+  <text x="804" y="576" fill="#56645a" font-family="Figtree, sans-serif" font-size="13">Nothing is deployed.</text>
+</svg>

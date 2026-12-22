@@ -1,0 +1,24 @@
+{
+  "site": "https://trikadance.com",
+  "siteName": "Trika Dance",
+  "pages": {
+    "home": {
+      "path": "/",
+      "file": "index.html",
+      "title": "Trika Dance · Full-stack software engineer",
+      "description": "Resume of Trika Dance, full-stack software engineer: experience, projects, skills and education.",
+      "ogDescription": "Full-stack engineer with 7 years in React, TypeScript, Node.js and PostgreSQL.",
+      "image": "/og/home.png",
+      "imageAlt": "Trika Dance, full-stack software engineer. trikadance.com"
+    },
+    "projects": {
+      "path": "/projects",
+      "file": "projects.html",
+      "title": "Workout · Trika Dance",
+      "description": "Case study: a local-first Expo app for iPhone and Android, used by two people and installed by hand. RIR training blocks, a workout player and on-device food logging. No accounts.",
+      "ogDescription": "A local-first iPhone and Android training and food log, used by two people. Case study by Trika Dance.",
+      "image": "/og/workout.png",
+      "imageAlt": "Workout case study by Trika Dance, beside the app's workout player screen."
+    }
+  }
+}

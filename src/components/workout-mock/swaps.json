@@ -1,0 +1,230 @@
+{
+"bench": [
+{
+"name": "Barbell Guillotine Bench Press",
+"tag": "harder",
+"meta": "chest \u00b7 barbell, plates, bench flat, rack"
+},
+{
+"name": "Wide-Grip Barbell Bench Press",
+"tag": "harder",
+"meta": "chest \u00b7 barbell, plates, bench flat, rack"
+},
+{
+"name": "Alternating Floor Press",
+"tag": "similar",
+"meta": "chest \u00b7 kettlebell"
+},
+{
+"name": "Barbell Incline Bench Press - Medium Grip",
+"tag": "similar",
+"meta": "chest \u00b7 barbell, plates, bench adjustable, rack"
+},
+{
+"name": "Bench Press - With Bands",
+"tag": "similar",
+"meta": "chest \u00b7 band"
+},
+{
+"name": "Clock Push-Up",
+"tag": "harder",
+"meta": "chest \u00b7 "
+},
+{
+"name": "Dips - Chest Version",
+"tag": "harder",
+"meta": "chest \u00b7 dip bar"
+},
+{
+"name": "Dumbbell Bench Press",
+"tag": "similar",
+"meta": "chest \u00b7 dumbbell, bench flat"
+}
+],
+"bench_meta": "chest",
+"row": [
+{
+"name": "Dumbbell Incline Row",
+"tag": "easier",
+"meta": "middle back \u00b7 dumbbell, bench adjustable"
+},
+{
+"name": "Bent Over Barbell Row",
+"tag": "easier",
+"meta": "middle back \u00b7 barbell, plates"
+},
+{
+"name": "Bent Over Two-Dumbbell Row",
+"tag": "easier",
+"meta": "middle back \u00b7 dumbbell"
+},
+{
+"name": "One-Arm Dumbbell Row",
+"tag": "easier",
+"meta": "middle back \u00b7 dumbbell"
+},
+{
+"name": "Reverse Grip Bent-Over Rows",
+"tag": "similar",
+"meta": "middle back \u00b7 barbell, plates"
+},
+{
+"name": "Seated Cable Rows",
+"tag": "easier",
+"meta": "middle back \u00b7 hyper pro"
+},
+{
+"name": "Alternating Kettlebell Row",
+"tag": "similar",
+"meta": "middle back \u00b7 kettlebell"
+},
+{
+"name": "Alternating Renegade Row",
+"tag": "harder",
+"meta": "middle back \u00b7 kettlebell"
+}
+],
+"row_meta": "middle back",
+"press": [
+{
+"name": "Barbell Shoulder Press",
+"tag": "harder",
+"meta": "shoulders \u00b7 barbell, plates, rack"
+},
+{
+"name": "Alternating Kettlebell Press",
+"tag": "harder",
+"meta": "shoulders \u00b7 kettlebell"
+},
+{
+"name": "Anti-Gravity Press",
+"tag": "similar",
+"meta": "shoulders \u00b7 barbell, plates"
+},
+{
+"name": "Arnold Dumbbell Press",
+"tag": "harder",
+"meta": "shoulders \u00b7 dumbbell"
+},
+{
+"name": "Bradford/Rocky Presses",
+"tag": "similar",
+"meta": "shoulders \u00b7 barbell, plates"
+},
+{
+"name": "Double Kettlebell Jerk",
+"tag": "harder",
+"meta": "shoulders \u00b7 kettlebell"
+},
+{
+"name": "Double Kettlebell Push Press",
+"tag": "harder",
+"meta": "shoulders \u00b7 kettlebell"
+},
+{
+"name": "Dumbbell One-Arm Shoulder Press",
+"tag": "harder",
+"meta": "shoulders \u00b7 dumbbell"
+}
+],
+"press_meta": "shoulders",
+"squat": [
+{
+"name": "Barbell Full Squat",
+"tag": "harder",
+"meta": "quadriceps \u00b7 barbell, plates, rack"
+},
+{
+"name": "Jefferson Squats",
+"tag": "harder",
+"meta": "quadriceps \u00b7 barbell, plates, rack"
+},
+{
+"name": "Narrow Stance Squats",
+"tag": "harder",
+"meta": "quadriceps \u00b7 barbell, plates, rack"
+},
+{
+"name": "Overhead Squat",
+"tag": "harder",
+"meta": "quadriceps \u00b7 barbell, plates, rack"
+},
+{
+"name": "Speed Squats",
+"tag": "harder",
+"meta": "quadriceps \u00b7 barbell, plates, rack"
+},
+{
+"name": "Squat with Bands",
+"tag": "harder",
+"meta": "quadriceps \u00b7 barbell, plates, rack"
+},
+{
+"name": "Weighted Jump Squat",
+"tag": "harder",
+"meta": "quadriceps \u00b7 barbell, plates, rack"
+},
+{
+"name": "Wide Stance Barbell Squat",
+"tag": "harder",
+"meta": "quadriceps \u00b7 barbell, plates, rack"
+}
+],
+"squat_meta": "quadriceps",
+"rdl": [
+{
+"name": "Clean",
+"tag": "similar",
+"meta": "hamstrings \u00b7 barbell, plates"
+},
+{
+"name": "Hang Snatch",
+"tag": "harder",
+"meta": "hamstrings \u00b7 barbell, plates"
+},
+{
+"name": "Hang Snatch - Below Knees",
+"tag": "harder",
+"meta": "hamstrings \u00b7 barbell, plates"
+},
+{
+"name": "Power Clean",
+"tag": "similar",
+"meta": "hamstrings \u00b7 barbell, plates"
+},
+{
+"name": "Power Snatch",
+"tag": "harder",
+"meta": "hamstrings \u00b7 barbell, plates"
+},
+{
+"name": "Snatch Pull",
+"tag": "similar",
+"meta": "hamstrings \u00b7 barbell, plates"
+},
+{
+"name": "Split Snatch",
+"tag": "harder",
+"meta": "hamstrings \u00b7 barbell, plates"
+},
+{
+"name": "Alternating Hang Clean",
+"tag": "similar",
+"meta": "hamstrings \u00b7 kettlebell"
+}
+],
+"rdl_meta": "hamstrings",
+"curl": [
+{
+"name": "Prone Manual Hamstring",
+"tag": "similar",
+"meta": "hamstrings \u00b7 "
+},
+{
+"name": "Seated Band Hamstring Curl",
+"tag": "similar",
+"meta": "hamstrings \u00b7 band"
+}
+],
+"curl_meta": "hamstrings"
+}

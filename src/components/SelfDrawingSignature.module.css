@@ -1,0 +1,41 @@
+.signature {
+  display: inline-block;
+  width: 100%;
+  color: currentColor;
+}
+
+.signature svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.signature path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 3px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: var(--len, 1000);
+  stroke-dashoffset: var(--len, 1000);
+  transition:
+    stroke-dashoffset 1.1s ease-out,
+    fill 0.5s ease-out;
+  transition-delay:
+    calc(var(--i, 0) * 0.1s),
+    calc(var(--i, 0) * 0.1s + 1.1s);
+}
+
+.signature.draw path {
+  stroke-dashoffset: 0;
+  fill: currentColor;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .signature path {
+    transition: none;
+    stroke-dashoffset: 0;
+    fill: currentColor;
+  }
+}
