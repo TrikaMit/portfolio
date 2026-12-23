@@ -83,7 +83,7 @@ export const resume: Resume = {
   role: 'Lead Full Stack Developer',
   location: 'Ontario, Canada',
   summary:
-    "Full-stack engineer with 7 years of experience in React, TypeScript, Node.js and PostgreSQL, currently leading front-end work on RBC's online investing platform. Built product end to end in a small RBC venture team, from Stripe subscription billing to the team's first production alerting, and uses AI tools daily for coding, debugging and architecture planning. Outside work, planned and built an iOS and Android workout app with Claude, including LLM-generated workout programs checked against a typed schema.",
+    "Full-stack engineer with 7 years of experience in React, TypeScript, Node.js and PostgreSQL, currently working on RBC's online investing platform",
   contact: {
     linkedin: 'https://www.linkedin.com/in/trika-dance',
     github: 'https://github.com/TrikaMit',
