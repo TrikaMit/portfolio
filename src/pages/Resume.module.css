@@ -165,10 +165,6 @@
   flex-wrap: nowrap;
   white-space: nowrap;
 }
-.barPdf {
-  margin-left: auto;
-  font-size: 0.95rem;
-}
 
 .jumpList {
   display: flex;
@@ -240,9 +236,6 @@
     flex-basis: auto;
     margin: 0 0 0 auto;
     padding: 0;
-  }
-  .barPdf {
-    margin-left: 0;
   }
 }
 
@@ -349,6 +342,11 @@
   padding-top: 1.25rem;
   border-top: 1px solid var(--color-line);
 }
+.menuFoot:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
 .menuAway {
   font-weight: 500;
   text-decoration: none;
@@ -357,9 +355,19 @@
 @media (max-width: 767.98px) {
   .heroNav,
   .barNav,
-  .barPdf,
   .siteNav {
     display: none;
+  }
+  /* Same top line as the case study menu: 1rem under the page, centered
+     on the signature row. The hero padding stays below that, so the name
+     does not climb into the control. */
+  .heroMenu {
+    position: absolute;
+    top: 1rem;
+    right: 0;
+    height: calc(8.75rem * 400 / 1236);
+    align-items: center;
+    margin-top: 0;
   }
 }
 @media (min-width: 768px) {
@@ -465,7 +473,9 @@
   .heroNav {
     display: flex;
     position: absolute;
-    top: clamp(2.5rem, 7vh, 4rem);
+    /* Same inset as the case study links: the bar's 1rem padding, then
+       centered on the signature that sets that bar's height. */
+    top: calc(1rem + (8.75rem * 400 / 1236 - 1.75rem) / 2);
     right: 0;
   }
   .heroText {

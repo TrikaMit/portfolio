@@ -6,7 +6,7 @@ import Stone from '@/components/resume/Stone'
 import WorkoutMock from '@/components/workout-mock/WorkoutMock'
 import ContactLinks from '@/components/ContactLinks'
 import StillSignature from '@/components/StillSignature'
-import { MobileMenu, PageLinks, PdfAction } from '@/components/SiteNav'
+import { MobileMenu, PageLinks } from '@/components/SiteNav'
 import RiverPath from '@/components/resume/RiverPath'
 import { seedFrom } from '@/lib/seed'
 import { cn } from '@/lib/cn'
@@ -216,7 +216,6 @@ export default function Projects() {
             <nav aria-label="Site">
               <PageLinks page="projects" />
             </nav>
-            <PdfAction className={rs.barPdf} />
           </div>
           <MobileMenu
             sections={chapters.map((c) => ({ id: c.id, label: c.title }))}

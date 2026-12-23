@@ -5,8 +5,8 @@ import styles from '@/pages/Resume.module.css'
 
 // The site's two pages share one menu: on wide screens a row of page links
 // (the current page underlined, the other in moss with an arrow), on phones a
-// single "Menu" control that opens a panel of the page's sections, the page
-// links and the PDF action.
+// single "Menu" control that opens a panel of the page's sections and the
+// page links.
 
 export type Page = 'resume' | 'projects'
 export type Section = { id: string; label: string }
@@ -95,11 +95,13 @@ export function MobileMenu({
   activeId,
   sectionsLabel,
   page,
+  id = 'site-menu',
 }: {
   sections: Section[]
   activeId: string | null
   sectionsLabel: string
   page: Page
+  id?: string
 }) {
   const [open, setOpen] = useState(false)
   const buttonRef = useRef<HTMLButtonElement>(null)
@@ -135,7 +137,7 @@ export function MobileMenu({
         type="button"
         className={styles.menuButton}
         aria-expanded={open}
-        aria-controls="site-menu"
+        aria-controls={id}
         onClick={() => setOpen((o) => !o)}
       >
         {open ? 'Close' : 'Menu'}
@@ -143,31 +145,32 @@ export function MobileMenu({
       <div className={cn(styles.menuScrim, open && styles.menuOpen)} onClick={close} aria-hidden="true" />
       <div
         ref={panelRef}
-        id="site-menu"
+        id={id}
         className={cn(styles.menuPanel, open && styles.menuOpen)}
         inert={!open}
       >
-        <nav aria-label={sectionsLabel}>
-          <ul className={styles.menuList}>
-            {sections.map((sec) => (
-              <li key={sec.id}>
-                <a
-                  href={`#${sec.id}`}
-                  className={styles.menuLink}
-                  aria-current={activeId === sec.id ? 'location' : undefined}
-                  onClick={close}
-                >
-                  {sec.label}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </nav>
+        {sections.length > 0 && (
+          <nav aria-label={sectionsLabel}>
+            <ul className={styles.menuList}>
+              {sections.map((sec) => (
+                <li key={sec.id}>
+                  <a
+                    href={`#${sec.id}`}
+                    className={styles.menuLink}
+                    aria-current={activeId === sec.id ? 'location' : undefined}
+                    onClick={close}
+                  >
+                    {sec.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )}
         <div className={styles.menuFoot}>
           <nav aria-label="Site">
             <PageLinks page={page} />
           </nav>
-          <PdfAction />
         </div>
       </div>
     </div>

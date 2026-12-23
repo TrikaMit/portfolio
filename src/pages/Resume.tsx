@@ -207,9 +207,6 @@ export default function Resume() {
     </ul>
   )
   const menuSections = groups.map((g) => ({ id: g, label: GROUP_LABELS[g] }))
-  const menu = (
-    <MobileMenu sections={menuSections} activeId={activeGroup} sectionsLabel="Resume sections" page="resume" />
-  )
 
   return (
     // data-scroll-center: a shared link opens with its stone centred (ScrollManager).
@@ -242,8 +239,13 @@ export default function Resume() {
               <PageLinks page="resume" />
             </nav>
           </div>
-          <PdfAction className={styles.barPdf} />
-          {menu}
+          <MobileMenu
+            id="resume-bar-menu"
+            sections={menuSections}
+            activeId={activeGroup}
+            sectionsLabel="Resume sections"
+            page="resume"
+          />
         </div>
       </div>
 
@@ -257,13 +259,12 @@ export default function Resume() {
 
         <header ref={heroRef} id="top" className={styles.hero}>
           <div className={styles.heroNav} data-text>
-            <nav aria-label="Resume sections">{jumpLinks}</nav>
-            <nav aria-label="Site" className={styles.jumpAway}>
+            <nav aria-label="Site">
               <PageLinks page="resume" />
             </nav>
           </div>
           <div className={styles.heroMenu}>
-            {menu}
+            <MobileMenu id="resume-top-menu" sections={[]} activeId={null} sectionsLabel="Resume sections" page="resume" />
           </div>
           <div className={styles.heroText}>
             <div>
