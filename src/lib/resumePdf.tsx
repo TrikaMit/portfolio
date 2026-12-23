@@ -5,20 +5,16 @@
 import { Document, Font, Link, Page, StyleSheet, Text, View } from '@react-pdf/renderer'
 import type { ReactNode } from 'react'
 import { resume, type Education, type Role } from '@/data/resume'
+// Static imports so the production build emits the files. A computed
+// `new URL(..., import.meta.url)` is left as a path the live site 404s.
+import latoRegular from '../assets/fonts/Lato-Regular.ttf'
+import latoBold from '../assets/fonts/Lato-Bold.ttf'
 
 const ink = '#111111'
 const body = '#222222'
 const muted = '#666666'
 const label = '#444444'
 const rule = '#888888'
-
-const latoRegular = fontSrc('../assets/fonts/Lato-Regular.ttf')
-const latoBold = fontSrc('../assets/fonts/Lato-Bold.ttf')
-
-function fontSrc(relative: string) {
-  const url = new URL(relative, import.meta.url)
-  return url.protocol === 'file:' ? decodeURIComponent(url.pathname) : url.href
-}
 
 let fontsReady = false
 function ensureFonts() {
